@@ -1,0 +1,31 @@
+body, html {
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    font-family: Georgia, serif;
+    color: antiquewhite;
+}
+body {
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#text {
+    font-size: clamp(2rem, 8vw, 5rem);
+     text-shadow: 3px 3px 5px rgb(255, 0, 255);
+}
+.fade {
+    animation: fade 5s ease-in-out infinite;
+}
+@keyframes fade {
+    0% {
+        opacity: 100%;
+    }
+    50% {
+        opacity: 0%;
+    }
+    100% {
+        opacity: 100%;
+    }
+}
