@@ -7,7 +7,24 @@
     <link rel="stylesheet" href="../css/page1.css">
 </head>
 <body>
-    <h1 id="text"></h1>
+    <div class="left">
+        <div class="left_container">
+            <img src="../image/รกส.jpg" alt="###" class="song">
+            <p id="playname"></p>
+            <input type="range" id="progress" value="0" min="0" max="100">
+            <audio id="audio"></audio>
+            <ul>
+                <li>
+                    <button id="rev"><img src="../image/back.png" alt=""></button></li>
+                <li>
+                    <button id="play"><img src="../image/play-button.png" alt=""></button></li>
+                <li>
+                    <button id="skip"><img src="../image/next.png" alt=""></button>
+                </li>
+            </ul>
+        </div>   
+    </div>
+    <div class="right"></div>
 </body>
 <script src="../js/page1.js"></script>
 </html>
